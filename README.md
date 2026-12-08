@@ -4,8 +4,8 @@
 
 I build web apps, SaaS products, dashboards and AI features with **React, Node.js, Express and MongoDB**, from the database and API to the screens your users see.
 
-🌐 **Portfolio:** [zain-portfolio-mocha.vercel.app](https://zain-portfolio-mocha.vercel.app)
-💼 **Hire me:** [Fiverr](https://www.fiverr.com/zain_dev_pro) · [LinkedIn](https://www.linkedin.com/in/zain-ul-aabideen-dev)
+🌐 **Portfolio:** [zain-portfolio-mocha.vercel.app](https://zain-portfolio-mocha.vercel.app)<br>
+💼 **Hire me:** [Fiverr](https://www.fiverr.com/zain_dev_pro) · [LinkedIn](https://www.linkedin.com/in/zain-ul-aabideen-dev)<br>
 📫 **Email:** zaincodex0@gmail.com
 
 ---
@@ -20,10 +20,10 @@ I build web apps, SaaS products, dashboards and AI features with **React, Node.j
 
 ## Tech stack
 
-**Frontend:** React · React Native (Expo) · TypeScript · JavaScript · Redux Toolkit · Tailwind CSS
-**Backend:** Node.js · Express · REST APIs · Socket.io · JWT / OAuth · Swagger
-**Databases:** MongoDB · PostgreSQL · Redis · Firebase
-**Integrations:** Stripe · OpenAI API · Google Maps API · Cloudinary
+**Frontend:** React · React Native (Expo) · TypeScript · JavaScript · Redux Toolkit · Tailwind CSS<br>
+**Backend:** Node.js · Express · REST APIs · Socket.io · JWT / OAuth · Swagger<br>
+**Databases:** MongoDB · PostgreSQL · Redis · Firebase<br>
+**Integrations:** Stripe · OpenAI API · Google Maps API · Cloudinary<br>
 **Tools:** Git & GitHub · Postman · EAS · Vercel
 
 ## Selected projects
